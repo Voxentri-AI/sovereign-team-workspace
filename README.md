@@ -6,7 +6,7 @@ Team chat, tasks and an AI assistant in one place, on your own server.
 
 <img src="demo.gif" width="480" alt="Demo: a team chat where an assistant sums up a meeting, creates three tasks and still answers when the internet is down">
 
-[Watch the same video with sound](demo.mp4)
+[Download this video with sound (MP4, about 2 MB)](demo.mp4?raw=true)
 
 ## The problem
 
